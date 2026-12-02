@@ -281,17 +281,19 @@ Or open it in a text editor that will fix it for you (`vi`, `nano`, ...).
 
 # non-alpha-in-dictionary
 
-Dictionary entries are composed of 26 letters (`a-z` in both uppercase and lowercase), apostrophe (`'`), and a newline (`\n`).
+By default, dictionary entries are composed of 26 letters (`a-z` in both uppercase and lowercase), apostrophe (`'`), and a newline (`\n`). - This can be changed (see [Feature: Configurable word characters](https://github.com/check-spelling/check-spelling/wiki/Feature%3A-Configurable-word-characters)).
 
-Words are generally at least 3 characters long. (This is tunable.)
+Words are generally at [least 3 characters long](https://github.com/check-spelling/check-spelling/wiki/Configuration#shortest_word).
 
 If you include any other characters (including `-`), the entry will be ignored.
 
-This is mostly a matter of pragmatism. You might be worried that the tool doesn't know the color `sea-green`, that's ok, the tool doesn't _see_ `sea-green`, it ignores the `-` and sees the words `sea` and `green`, and unless you remove one or both of those words from its dictionary (using `reject.txt`), it will accept both.
+This is mostly a matter of pragmatism. If `-` is matched by [`ignore-pattern`](https://github.com/check-spelling/check-spelling/wiki/Configuration#ignore-pattern), you might be worried that the tool doesn't know the color `sea-green`, that's ok, the tool doesn't _see_ `sea-green`, it ignores the `-` and sees the words `sea` and `green`, and unless you remove one or both of those words from its dictionary (using `reject.txt`), it will accept both.
 
 Since it doesn't see `sea-green` as a single word, trying to add `sea-green` to your dictionary won't work.
 
 ## <a id="non-alpha-in-dictionary-r"></a>Resolution
+
+- If the item includes a `'` and [`punctuation-pattern`](https://github.com/check-spelling/check-spelling/wiki/Configuration#punctuation-pattern) covers `'`, ensure that your [`ignore-pattern`](https://github.com/check-spelling/check-spelling/wiki/Configuration#ignore-pattern) doesn't match `'`.
 
 - If the word you're trying to put in the dictionary is `pre-emptively`, just replace all instances of it with `preemptively`.
 
