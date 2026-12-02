@@ -6,6 +6,7 @@
 ## Supported
 
 - [prerelease](#prerelease)
+- [v0.0.27](#v0027)
 - [v0.0.26](#v0026)
 
 ## Prerelease
@@ -15,6 +16,13 @@
 🌟 Almost ready to transition from `prerelease` to release 🍽️
 
 -->
+
+## v0.0.27
+
+[v0.0.27](https://github.com/check-spelling/check-spelling/releases/tag/v0.0.27)
+
+- 🏃 Caching of per file output
+- 👥 Merge Group support
 
 ## v0.0.26
 
