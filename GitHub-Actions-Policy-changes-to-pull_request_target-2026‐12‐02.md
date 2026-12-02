@@ -1,5 +1,11 @@
 Upcoming changes will result in [pull_request_target blocked by default December 2, 2026](https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2/).
 
+## Proper fix
+
+A [v0.0.27 release](https://github.com/check-spelling/check-spelling/releases/tag/v0.0.27) was made Wednesday, December 2, 2026.
+
+You'll want to refresh your workflows, see [spell-check-this: .github/workflows](https://github.com/check-spelling/spell-check-this/tree/06a9d85f9d03fa2a9739ecc2061678a50643d473/.github/workflows).
+
 ## Temporary workaround
 
 1. Visit https://github.com/organizations/:org-name/settings/actions/rules
@@ -75,5 +81,3 @@ check-spelling prerelease includes support for a [split workflow](https://github
   ```
 
   If you aren't using the `push` comment block, you'd remove that from the workflow.
-
-A [v0.0.27 release](https://github.com/check-spelling/check-spelling/releases/tag/v0.0.27) should come by Sunday, November 29, 2026.
